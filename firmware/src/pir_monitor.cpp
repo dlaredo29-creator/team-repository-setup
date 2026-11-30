@@ -34,6 +34,9 @@ void showPirState(PirState state, bool motionDetected,
     case PIR_UNHURRIED:
       paceLabel = "UNHURRIED";
       break;
+    case PIR_FRANTIC:
+      paceLabel = "FRANTIC";
+      break;
     case PIR_NOBODY:
       paceLabel = "NOBODY";
       break;
@@ -69,6 +72,9 @@ void printPirState(PirState state) {
       break;
     case PIR_UNHURRIED:
       Serial.println("UNHURRIED");
+      break;
+    case PIR_FRANTIC:
+      Serial.println("FRANTIC");
       break;
     case PIR_NOBODY:
       Serial.println("NOBODY");
